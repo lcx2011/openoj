@@ -1,0 +1,19 @@
+{
+  "name": "OpenOJ",
+  "version": "1.0.0",
+  "description": "Online Judge System with Beautiful CLI Interface",
+  "api": {
+    "default_url": "http://localhost:8000",
+    "timeout": 30000
+  },
+  "judge": {
+    "supported_languages": ["cpp", "python", "java", "javascript"],
+    "default_language": "cpp",
+    "time_limit": 1000,
+    "memory_limit": 256
+  },
+  "cli": {
+    "theme": "default",
+    "auto_update": true
+  }
+}

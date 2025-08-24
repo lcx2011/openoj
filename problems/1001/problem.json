@@ -1,0 +1,19 @@
+{
+  "title": "Add Two Numbers",
+  "difficulty": "Medium",
+  "tags": ["Linked List", "Math", "Recursion"],
+  "time_limit": 2000,
+  "memory_limit": 256,
+  "examples": [
+    {
+      "input": "l1 = [2,4,3], l2 = [5,6,4]",
+      "output": "[7,0,8]",
+      "explanation": "342 + 465 = 807."
+    }
+  ],
+  "constraints": [
+    "The number of nodes in each linked list is in the range [1, 100].",
+    "0 <= Node.val <= 9",
+    "It is guaranteed that the list represents a number that does not have leading zeros."
+  ]
+}

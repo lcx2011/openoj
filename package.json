@@ -1,0 +1,20 @@
+{
+  "name": "openoj",
+  "version": "1.0.0",
+  "description": "OpenOJ - Online Judge System with Beautiful CLI",
+  "private": true,
+  "workspaces": [
+    "cli"
+  ],
+  "scripts": {
+    "dev:cli": "cd cli && npm run dev",
+    "build:cli": "cd cli && npm run build",
+    "dev:backend": "cd backend && python main.py",
+    "install:cli": "cd cli && npm install",
+    "install:backend": "cd backend && pip install -r requirements.txt",
+    "setup": "npm run install:cli && npm run install:backend"
+  },
+  "keywords": ["cli", "oj", "online-judge", "react", "python"],
+  "author": "OpenOJ Team",
+  "license": "MIT"
+}
